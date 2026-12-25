@@ -25,11 +25,8 @@ jobs:
                       10.0.x
                       11.0.x
 
-            - name: Run tests
-              run: dotnet test
-
             - name: Run publish script
-              run: ./publish-nix.sh -p
+              run: ./publish-nix.sh -rp
 
             - name: Update rolling tag
               run: |
