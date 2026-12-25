@@ -94,11 +94,11 @@ echo "  Version (-v)                          $HAS_VERSION ($BUILD_VERSION)"
 echo " "
 
 # Create the build matrix arrays
-AVALONIA_FRAMEWORKS=("net11.0")
-AVALONIA_RUNTIMES=("win-x86" "win-x64" "win-arm64" "linux-x64" "linux-arm64" "osx-x64" "osx-arm64")
-UI_FRAMEWORKS=("net11.0-windows")
+AVALONIA_FRAMEWORKS=()
+AVALONIA_RUNTIMES=("win-x86" "win-x64")
+UI_FRAMEWORKS=("net40", "net48", "net10.0-windows")
 UI_RUNTIMES=("win-x86" "win-x64")
-CHECK_FRAMEWORKS=("net11.0")
+CHECK_FRAMEWORKS=()
 CHECK_RUNTIMES=("win-x86" "win-x64" "win-arm64" "linux-x64" "linux-arm64" "osx-x64" "osx-arm64")
 
 # Use expanded framework lists, if requested
